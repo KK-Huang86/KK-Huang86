@@ -1,6 +1,6 @@
 ## Hi there.  👋  It's Kk .
 
-### A Web Developer from Taiwan.
+### A Software Engineer from Taiwan.
 
 ### 簡介
 歷史學系與歷史學研究所畢業，在歷史的學海中悠遊十餘年，曾撰寫一篇碩士[論文](https://hdl.handle.net/11296/w2x6t6)，主要研究為清史與清代邊疆議題。
